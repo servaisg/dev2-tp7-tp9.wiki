@@ -1,11 +1,11 @@
 ## Lien pour le code fraction.py :
-
+https://github.com/servaisg/dev2-tp7-tp9/blob/main/fraction.py
 
 ## Lien pour le code fraction_test.py : 
-
+https://github.com/servaisg/dev2-tp7-tp9/blob/main/fraction_tests.py
 
 ## Lien pour la video TP : 
-
+https://youtu.be/Z0NmURELtZg
 
 ## Tableau excel avec les valeurs de tests identifiées pour chaque méthode : 
 
